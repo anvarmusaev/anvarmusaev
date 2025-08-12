@@ -1,9 +1,8 @@
 # About me
-<p><h2>👋🏻Hey! I'm Musaev Anvar. I'm Backend developer.</h2></p>
+<p><h2>👋🏻Hey! I'm Anvar Musaeva. I'm Backend developer.</h2></p>
 
 
 
-- Telegram:                           [musaevanvar](https://t.me.musaevanvar)
 ## Main tools
 [![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
 
